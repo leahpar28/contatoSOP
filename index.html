@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seu Nome - Contatos</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        /* --- Configurações Gerais --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body, html {
+            height: 100%;
+            font-family: 'Poppins', sans-serif; 
+        }
+
+        body {
+            /* MUDANÇA AQUI: 
+              Removida a imagem de fundo.
+              Adicionado um fundo azul marinho bem escuro.
+            */
+            background-color: #0c142e; /* Tom de azul marinho escuro */
+
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; 
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        /* --- O Efeito "Glassmorphism" (VERSÃO ESCURA) --- */
+        .glass-container {
+            width: 100%;
+            max-width: 500px; 
+            padding: 2.5rem; 
+            border-radius: 15px; 
+            text-align: center;
+            color: white; /* Texto principal branco */
+
+            /* COR DO QUADRADO (Mantida, como pedido) */
+            background: rgba(102, 93, 131, 0.25); /* Fundo escuro/roxo transparente */
+            backdrop-filter: blur(10px); /* O desfoque */
+            border: 1px solid rgba(255, 255, 255, 0.12); /* Borda de "vidro" sutil */
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3); 
+        }
+
+        /* --- Conteúdo Dentro da Caixa --- */
+        .glass-container header h1 {
+            font-weight: 600;
+            font-size: 2.2rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .glass-container header p {
+            font-weight: 300;
+            font-size: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        /* --- Grade de Links (2x2) --- */
+        .links-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr; 
+            gap: 1.5rem; 
+        }
+
+        .link-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+            
+            background: transparent; 
+            border-radius: 10px;
+            
+            text-decoration: none;
+            /* COR DOS ÍCONES (Mantida branca para contraste) */
+            color: white; 
+            font-weight: 400;
+            
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+
+        /* Ícone */
+        .link-card i {
+            font-size: 2rem; 
+            margin-bottom: 0.75rem;
+        }
+
+        /* Texto */
+        .link-card span {
+            font-size: 0.9rem;
+        }
+
+        /* Efeito ao passar o mouse */
+        .link-card:hover {
+            transform: scale(1.05); 
+            background: rgba(255, 255, 255, 0.1); 
+        }
+    </style>
+    </head>
+<body>
+
+    <main class="glass-container">
+        
+        <header>
+            <h1>Seu Nome Aqui</h1>
+            <p>Me encontre nas redes sociais</p>
+        </header>
+
+        <div class="links-grid">
+            
+            <a href="#" class="link-card"> <i class="fa-brands fa-instagram"></i>
+                <span>Instagram</span>
+            </a>
+
+            <a href="#" class="link-card"> <i class="fa-brands fa-linkedin-in"></i>
+                <span>LinkedIn</span>
+            </a>
+
+            <a href="#" class="link-card"> <i class="fa-brands fa-facebook-f"></i>
+                <span>Facebook</span>
+            </a>
+
+            <a href="mailto:seu-email@aqui.com" class="link-card"> <i class="fa-solid fa-envelope"></i>
+                <span>Email</span>
+            </a>
+
+        </div>
+
+    </main>
+    
+</body>
+</html>
